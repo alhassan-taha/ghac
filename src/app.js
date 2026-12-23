@@ -1,12 +1,10 @@
-function greet(name){
-    return `Hello, ${name}!`
-    }
+function greet(name) {
+    return `Hello, ${name}!`;
+}
 
-    module.export = greet; // Ensure function is exportable
-    // If run directlry, print output (useful for debugging)
+module.exports = greet; // Ensure function is exportable
 
-    if(require.main === module){
-        console.log(greet("World"))
-    }
-    
-
+// If run directly, print output (useful for debugging)
+if (require.main === module) {
+    console.log(greet("World"));
+}
